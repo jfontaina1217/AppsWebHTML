@@ -1,0 +1,72 @@
+/* Full d'estil de la Gestoria Sa Plaça.
+   Dona estil als elements HTML: header, nav, main, footer, títols, llistes...
+   Si l'HTML està ben marcat, la pàgina es veu bé. No cal modificar-lo. */
+
+body {
+  margin: 0;
+  font-family: 'Courier New', Courier, monospace, Helvetica, sans-serif;
+  background-color: #f1d69c;
+  color: #15233B;
+  line-height: 1.5;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 32px;
+  background-color: white;
+  border-bottom: 4px solid #f1a501;
+}
+
+header img {
+  height: 85px;
+}
+
+nav a {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background-color: #e27b05;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+}
+
+nav a:hover {
+  background-color: #5c3606;
+}
+
+main {
+  max-width: 820px;
+  margin: 28px auto;
+  padding: 8px 32px 24px;
+  background-color: rgb(65, 38, 2);
+  border-radius: 10px;
+}
+
+h1, h2, h3 {
+  color: #d89506;
+}
+
+h1 {
+  font-size: 30px;
+}
+
+li {
+  margin: 4px 0;
+}
+
+a {
+  color: #00bbff;
+}
+
+footer {
+  padding: 16px;
+  text-align: center;
+  font-size: 14px;
+  color: white;
+  background-color: #744403;
+}
