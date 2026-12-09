@@ -9,11 +9,9 @@ let octeto4 = Number(prompt("Introduzca el numero del cuarto octeto "))
 //Identificar si es correcta
 let correcta = (undefined)
 if ( octeto1 >= 0 && octeto1 <= 255 && octeto2 >= 0 && octeto2 <= 255 && octeto3 >= 0 && octeto3 <= 255 && octeto4 >= 0 && octeto4 <= 255 ) {
-    alert()
     alert(`La IP introducida es ${octeto1}.${octeto2}.${octeto3}.${octeto4}`)
     correcta = true
 } else {
-    alert()
     alert("La IP introducida es incorrecta.")
     correcta = false
 }
