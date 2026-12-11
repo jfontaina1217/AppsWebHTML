@@ -86,6 +86,7 @@ footer {
 table {
   width: 100%;
   border-collapse: collapse;
+  text-align: center;
   margin: 12px 0 20px;
 }
 
@@ -97,10 +98,13 @@ caption {
 
 th, td {
   padding: 8px 12px;
-  border: 1px solid #D5DEE8;
-  text-align: left;
+  border: 1px solid #000000;
 }
 
 th {
-  background-color: #EEF3F7;
+  background-color: #add7fa;
+}
+
+td {
+  background-color: rgb(235, 231, 231);
 }
