@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Index</title>
+    <title>Cita</title>
     <link rel="stylesheet" href="estil.css">
 </head>
 
@@ -21,16 +21,50 @@
     <main>
         <h1>Demanar cita</h1>
         <form action="https://httpbin.org/get">
-            <label for="nom">Nom i llinatges</label>
-            <input type="text" id="nom" name="nom">
-            <label for="correu">Correu electrònic</label>
-            <input type="email" id="correu" name="correu">
-            <label for="telefon">Telefono</label>
-            <input type="tel" id="telefon" name="telefono">
-            <label for="data">Data</label>
-            <input type="date" id="data" name="fecha">
-            <label for="hora">Hora</label>
-            <input type="time" id="hora" name="hora">
+            <fieldset>
+                <legend>Les teves dades</legend>
+                <label for="nom">Nom i llinatges</label>
+                <input type="text" id="nom" name="nom" placeholder="Introdeix el teu nom" required>
+
+                <label for="correu">Correu electrònic</label>
+                <input type="email" id="correu" name="correu" placeholder="Introdeix el teu correu" required>
+
+                <label for="telefon">Telefono</label>
+                <input type="tel" id="telefon" name="telefono" placeholder="Introdeix el teu numero" pattern="[0-9]{9}"
+                    required>
+            </fieldset>
+            
+            <fieldset>
+                <legend>Opcións de la cita</legend>
+                <label for="data">Data</label>
+                <input type="date" id="data" name="fecha" min="2027-01-07">
+
+                <label for="hora">Hora</label>
+                <input type="time" id="hora" name="hora">
+
+                <label for="servei">Servei</label>
+                <select id="servei" name="servei">
+                    <option value="renda">Declaracio de la renda</option>
+                    <option value="autonom">Alta d'autonom</option>
+                    <option value="nomines">Nòmines</option>
+                    <option value="comptabilitat">Comptabilitat d'empreses</option>
+                </select>
+
+                <p>
+                    <input type="radio" id="presencial" name="modalitat" value="Presencial" checked>
+                    <label for="presencial">A l'oficina</label>
+
+                    <input type="radio" id="telefonica" name="modalitat" value="Telefon">
+                    <label for="telefonica">Per Telefón</label>
+                </p>
+
+                <label for="comentaris">Comentaris</label>
+                <textarea id="comentaris" name="comentaris" rows="3" cols="10" maxlength="300"></textarea>
+            </fieldset>
+
+            <input type="checkbox" id="politica" name="politica" required>
+            <label for="politica">Acceptes la politica de l'empresa?</label>
+
             <p><button type="submit">Enviar</button></p>
         </form>
     </main>
