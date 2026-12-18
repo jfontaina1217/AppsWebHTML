@@ -11,7 +11,7 @@
 <body>
     <header>
         <img src="img/logo.png" alt="Logo">
-        <h1>Tienda de comida rapida</h1>
+        <h1>Tenda de menjar rápid</h1>
         <nav>
             <a href="index.html">Inici</a>
             <a href="serveis.html">Serveis</a>
@@ -23,14 +23,68 @@
         <form action="https://httpbin.org/post" method="post">
             <fieldset>
                 <legend>Envio</legend>
-                <label for="recogida">Tipus d'enviament</label>
+
+                <label for=" recogida">Tipus d'enviament</label>
                 <select id="recogida" name="recogida" required>
-                    <option value="renda">Enviament a domicili</option>
-                    <option value="autonom">Recollida en tenda</option>
+                    <option value="domicili">Enviament a domicili</option>
+                    <option value="tenda">Recollida en tenda</option>
                 </select>
+
                 <label for="direccio">Direccio d'enviament:</label>
-                <input type="text" id="direccio" name="direccio">
+                <input type="text" id="direccio" name="direccio" placeholder="Rellena aquest camp si es necessari."
+                    required>
             </fieldset>
+
+            <fieldset>
+                <legend>Productos</legend>
+                <input type="checkbox" id="burger" name="productes" value="Cheeseburger">
+                <label for="burger">Cheeseburger</label>
+
+                <input type="checkbox" id="bigmac" name="productes" value="Big Mac">
+                <label for="bigmac">Big Mac</label>
+
+                <input type="checkbox" id="aigua" name="productes" value="Aigua">
+                <label for="aigua">Aigua</label>
+
+                <input type="checkbox" id="cocacola" name="productes" value="Coca Cola">
+                <label for="cocacola">Coca Cola</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Dades per efectuar la compra</legend>
+                <label for="titular">Titular de la targeta</label>
+                <input type="text" id="titular" name="titular" required>
+
+                <label for="targeta">Nombre de la targeta</label>
+                <input type="text" id="targeta" name="targeta" pattern="[0-9]{16}" required>
+
+                <label for="ccv">CCV</label>
+                <input type="text" id="ccv" name="ccv" pattern="[0-9]{3}" required>
+
+                <label for="data">Data de caducitat</label>
+                <input type="date" id="date" name="data" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Dades opcionals</legend>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email">
+
+                <label for="telefon">Telefon</label>
+                <input type="tel" id="telefon" pattern="[0-9]{9}" name="telefon">
+
+                <p>
+                    <input type="radio" id="hombre" name="genero" value="Male" checked>
+                    <label for="hombre">Male</label>
+
+                    <input type="radio" id="mujer" name="genero" value="Female">
+                    <label for="mujer">Female</label>
+                </p>
+            </fieldset>
+
+            <p><button type="submit">Enviar</button></p>
+
         </form>
     </main>
     <footer>
